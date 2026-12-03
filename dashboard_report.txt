@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 2
-**Pending Unexplored Queue Scope:** 0
+**Total Unique Sub-System Paths Mapped:** 1
+**Pending Unexplored Queue Scope:** 1
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -11,102 +11,47 @@ The page is a login page for the Saveetha Engineering College Workspace. It is d
 
 ### Actions and Transactional Parameters
 1. **Sign in**: The primary action is to sign in using the username and password provided.
-2. **Forgot help**: A link to request help if the user needs assistance.
+2. **Forgot help**: A link to request help with the login process.
 3. **Request access**: A link for new users to request access to the system.
-4. **Agree to terms**: A note indicating that by continuing, the user agrees to the latest security and privacy terms.
+4. **Agree to terms**: A note indicating that by continuing, users agree to the latest security and privacy terms.
 
 ### Data Element Blocks
 1. **Header Section**:
    - **Logo**: The Saveetha Engineering College logo is displayed at the top.
    - **Welcome Message**: "Welcome to Saveetha Engineering College Workspace" is prominently displayed.
-   - **Features**: A list of features such as accessing class schedules, booking events, and tracking progress.
+   - **Features**: A list of features such as accessing class schedules, booking events, and tracking academic progress.
 
 2. **Login Section**:
    - **Username Field**: A text input field for the username.
    - **Password Field**: A text input field for the password.
    - **Sign in Button**: A green button labeled "Sign in" to submit the login credentials.
-   - **Forgot help**: A link to request help if the user needs assistance.
+   - **Forgot help**: A link to request help with the login process.
    - **Request access**: A link for new users to request access to the system.
+   - **Agree terms**: A note indicating that by continuing, users agree to the latest security and privacy terms.
 
 3. **Footer Section**:
    - **Authentication**: A section explaining that the login is secure using institutional credentials.
    - **24/7 Access**: A section stating that access is available anytime from campus or home.
 
 ### Table Structure
-The page is structured with a main content area on the left and a login form on the right. The main content area contains the welcome message, features, and footer sections. The login form is on the right side, containing fields for username and password, a sign-in button, and links for help and access.
+The page is structured as follows:
+- **Header**: Contains the logo and welcome message.
+- **Main Content**: Contains the login form and features.
+- **Footer**: Contains the authentication and access information.
 
 ### Score Layout
-The page is designed to be user-friendly and secure. The login form is prominently displayed, and the main content area provides clear information about the system's features. The footer section ensures that users are aware of the security measures in place.
+The page is designed to be user-friendly and secure. The login form is prominently displayed, and the features are clearly listed. The footer provides additional information about the login process and access options.
 
-### Variable Values
-- **Username Field**: The username field is empty.
-- **Password Field**: The password field is empty.
-- **Sign in Button**: The sign-in button is not clicked.
-- **Forgot help**: The "Forgot help" link is not clicked.
-- **Request access**: The "Request access" link is not clicked.
-- **Agree to terms**: The user has not agreed to the terms.
+### Variable Value
+- **Username Field**: The username is a text input field.
+- **Password Field**: The password is a text input field.
+- **Sign in Button**: The sign in button is a green button.
+- **Forgot help**: The link to request help is a text link.
+- **Request access**: The link for new users to request access is a text link.
+- **Agree terms**: The note indicating agreement to terms is a text note.
 
-### Structural Functionality
-The page serves the wider system functions by providing a secure login mechanism for students to access their academic portal and institutional services. The login form is designed to be user-friendly, and the main content area provides clear information about the system's features. The footer section ensures that users are aware of the security measures in place.
-
---•--•--
-
-## Portal Path Endpoint: Need help?
-- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3DlpRLjZighRf8KBu2Zpf9IQ%26nonce%3Dc_bOmfHdDj2wbdT41Nsv0Q%26code_challenge%3D6yXo6YC-LBpAQSa7qTe5qYKP_PRJmFTlm4lWIzc4tik%26code_challenge_method%3DS256#
-### Structural Analysis Breakdown:
-### Page Overview
-
-The page in question is a login page for the Saveetha Engineering College Workspace. The layout is designed to guide users through the login process, ensuring a secure and user-friendly experience. The page is divided into two main sections: the left sidebar and the right login form.
-
-### Left Sidebar
-- **Title**: "Welcome to Saveetha Engineering College Workspace"
-- **Subtitle**: "Securely access your academic portal and institutional services."
-- **Features**:
-  - Access your class schedules and groups.
-  - Book campus events, seminars, and workshops.
-  - Request letters and official documents.
-  - Track mentor guides and academic progress.
-- **Authentication**: 
-  - Secure login using your institutional credentials.
-  - 24/7 Access: Available anytime from campus or home.
-
-### Right Login Form
-- **Header**: 
-  - Logo of Saveetha Engineering College.
-  - "Sign in" text.
-  - "Use your account credentials to continue" text.
-- **Form Fields**:
-  - **Username**: Input field for username.
-  - **Password**: Input field for password.
-  - **Forgot help?**: Link to help page.
-  - **Sign in button**: Green button to submit login credentials.
-- **Additional Links**:
-  - "New here? Request access" link.
-
-### Page Functionality
-1. **Login Process**:
-   - Users need to enter their username and password to access the workspace.
-   - The form includes a "Forgot help?" link for assistance.
-   - The "Sign in" button is the primary action to submit the login credentials.
-
-2. **Authentication**:
-   - The page emphasizes secure login using institutional credentials.
-   - It also highlights 24/7 access, indicating availability from anywhere.
-
-3. **Additional Resources**:
-   - The "New here? Request access" link suggests that new users can request access, indicating a registration or account creation process.
-
-### Security and Privacy
-- The page emphasizes security with a focus on institutional credentials.
-- The presence of a "Forgot help?" link suggests support for users who might need assistance with their login credentials.
-
-### Page Structure
-- **Responsive Design**: The layout is designed to be responsive, ensuring it works well on both desktop and mobile devices.
-- **Color Scheme**: Dark background with light text for readability.
-- **Visual Elements**: The use of icons and clear labels helps in guiding users through the login process.
-
-### Conclusion
-This page is designed to facilitate secure and efficient access to the Saveetha Engineering College Workspace. It provides clear instructions and resources for both existing and new users, ensuring a smooth login experience. The layout is user-friendly and emphasizes security, making it an effective tool for managing institutional access.
+### Structural Function
+The page serves the wider system functions by providing a secure login mechanism for students to access their academic portal and institutional services. The features listed in the header ensure that users can easily find the information they need, such as class schedules, events, and academic progress. The footer provides additional information about the login process and access options, ensuring that users understand the security and privacy terms.
 
 --•--•--
 
