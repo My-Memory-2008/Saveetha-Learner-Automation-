@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 1
-**Pending Unexplored Queue Scope:** 1
+**Total Unique Sub-System Paths Mapped:** 2
+**Pending Unexplored Queue Scope:** 0
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -61,6 +61,62 @@ The layout serves the following broader system functions:
 
 ### Conclusion
 This page is designed to control user authentication, access control, and user onboarding. It ensures that users can securely access various academic and institutional services while providing them with the necessary help and onboarding information.
+
+--•--•--
+
+## Portal Path Endpoint: Need help?
+- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3DmYg_9LHTsy_FaCZjalIAhA%26nonce%3Dbxy4DMNlwc_n6jMHkcuGCw%26code_challenge%3DwYr7C9plkcnNSoCAtSuciAYqVYDuPOJS-blnpnr6eCo%26code_challenge_method%3DS256#
+### Structural Analysis Breakdown:
+Certainly! Let's break down the elements and their roles in the student portal layout you provided.
+
+### 1. Actions and Transactional Parameters
+
+The page controls the following actions and transactional parameters:
+
+- **Sign-in Process**: Users can sign in using their credentials.
+- **Access to Academic Portal**: Users can access their class schedules, campus events, official documents, and academic progress.
+- **24/7 Access**: Users can access the portal anytime from campus or home.
+- **Central Authentication**: The portal uses central authentication for secure login.
+- **Request Access**: Users can request access if they are new to the system.
+- **Security Terms**: Users agree to the latest security and privacy terms by continuing.
+
+### 2. Data Element Blocks and Table Structure
+
+#### Main Content Area
+- **Header Section**:
+  - **Logo**: The logo of Saveetha Engineering College.
+  - **Welcome Message**: "Welcome to Saveetha Engineering College Workspace."
+  - **Features**: A list of benefits such as accessing class schedules, booking events, and tracking academic progress.
+
+#### Sidebar Section
+- **Authentication Section**:
+  - **Icon**: A lock icon.
+  - **Text**: "Authentication" with a brief description about secure login using institutional credentials.
+  - **Button**: "Sign in" button.
+
+#### Main Content Area (Right Side)
+- **Sign-in Form**:
+  - **Logo**: The logo of Saveetha Engineering College.
+  - **Sign-in Section**:
+    - **Username Field**: A text input field for username.
+    - **Password Field**: A text input field for password.
+    - **Help Link**: "Need help?" link.
+    - **Submit Button**: "Sign in" button.
+    - **New Access Link**: "New here?" link with a "Request access" button.
+  - **Footer**: "By continuing you agree to the latest security and privacy terms."
+
+### 3. Structural Role in the Wider System Functions
+
+This layout segment serves the following broader system functions:
+
+- **User Authentication**: Ensures secure access to the student portal using institutional credentials.
+- **User Interface**: Provides a user-friendly interface for signing in and accessing various services.
+- **Accessibility**: Offers 24/7 access from anywhere, enhancing user convenience.
+- **Security**: Encourages users to agree to the latest security and privacy terms, ensuring data protection.
+- **New User Onboarding**: Facilitates new users to request access if they are not yet registered.
+
+### Summary
+This layout is designed to provide a seamless and secure user experience for accessing the student portal. It includes essential elements for authentication, access, and user onboarding, all while maintaining a clean and user-friendly interface.
 
 --•--•--
 
