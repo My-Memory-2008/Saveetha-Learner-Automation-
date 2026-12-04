@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 1
-**Pending Unexplored Queue Scope:** 1
+**Total Unique Sub-System Paths Mapped:** 2
+**Pending Unexplored Queue Scope:** 0
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -48,6 +48,81 @@ The page is designed to be user-friendly and secure. The login form is prominent
 
 ### Structural Functionality
 The page serves the wider system functions by providing a secure login mechanism for students to access their academic portal and institutional services. The login form is designed to be user-friendly, and the main content area provides clear information about the system's features. The footer section ensures that users are aware of the security measures in place.
+
+--•--•--
+
+## Portal Path Endpoint: Need help?
+- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3DUkB0zxJj-rNRwB0tRipo-Q%26nonce%3DVBlnhv0usaRPqLYlB0Pt9g%26code_challenge%3DBBcLELDPY_EeuaeJEcRFWMVC1WUILS31MJzo9pObLfk%26code_challenge_method%3DS256#
+### Structural Analysis Breakdown:
+Certainly! Let's break down the elements and their roles in the student portal layout you provided.
+
+### 1. Actions and Transactional Parameters
+The page controls the following actions and transactional parameters:
+- **Sign-in**: Users can sign in using their credentials.
+- **Accessing Services**: Users can access various academic and institutional services such as class schedules, campus events, official documents, and more.
+- **24/7 Access**: Users can access the system anytime from campus or home.
+- **Request Access**: New users can request access to the system.
+- **Central Authentication**: The system uses central authentication for user login.
+
+### 2. Data Element Blocks
+The page contains several data element blocks that are essential for user interaction and system functionality. Here is a detailed breakdown:
+
+#### 2.1. Central Authentication
+- **Description**: This is the primary authentication mechanism used by the system.
+- **Elements**:
+  - **Username Field**: Users can enter their username.
+  - **Password Field**: Users can enter their password.
+  - **Sign-in Button**: Users can click this button to sign in.
+  - **Need Help Link**: Users can click this link for assistance.
+
+#### 2.2. Welcome Message
+- **Description**: This section greets users and explains the purpose of the system.
+- **Elements**:
+  - **Welcome Message**: "Welcome to Saveetha Engineering College Workspace."
+  - **Security Statement**: "Securely access your academic portal and institutional services."
+  - **Features List**: A list of features such as accessing class schedules, booking events, and more.
+
+#### 2.3. Authentication Information
+- **Description**: This section provides information about the authentication process.
+- **Elements**:
+  - **Authentication Icon**: A lock icon to indicate secure login.
+  - **Authentication Description**: "Secure login using your institutional credentials."
+  - **24/7 Access Icon**: A clock icon to indicate 24/7 access.
+  - **24/7 Access Description**: "Available anytime from campus or home."
+
+#### 2.4. Request Access Information
+- **Description**: This section informs new users about how to request access.
+- **Elements**:
+  - **Request Access Link**: "Request access" link.
+  - **New User Information**: "New here? Request access."
+
+### 3. Table Structure and Score Layout
+The page uses a table-like structure to organize the information and functionality. Here is a breakdown of the table structure:
+
+#### 3.1. Table Structure
+- **Header Row**: Contains the title and description of the page.
+- **Body Rows**: Contains the main content and interactive elements.
+- **Footer Row**: Contains the authentication information and request access information.
+
+#### 3.2. Score Layout
+- **Score 1**: Central Authentication
+  - **Elements**: Username, Password, Sign-in Button, Need Help Link
+- **Score 2**: Welcome Message
+  - **Elements**: Welcome Message, Security Statement, Features List
+- **Score 3**: Authentication Information
+  - **Elements**: Authentication Icon, Authentication Description, 24/7 Access Icon, 24/7 Access Description
+- **Score 4**: Request Access Information
+  - **Elements**: Request Access Link, New User Information
+
+### 4. Structural Functionality
+The layout serves the wider system functions by:
+- **Central Authentication**: Ensures secure access to the system.
+- **Welcome Message**: Provides a welcoming message and explains the purpose of the system.
+- **Features List**: Highlights the key functionalities available to users.
+- **Authentication Information**: Provides clear instructions on how to log in.
+- **Request Access Information**: Facilitates new user registration and access requests.
+
+This layout ensures that users have a clear and secure path to access the system, while also providing necessary information and support.
 
 --•--•--
 
