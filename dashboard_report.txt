@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 1
-**Pending Unexplored Queue Scope:** 1
+**Total Unique Sub-System Paths Mapped:** 2
+**Pending Unexplored Queue Scope:** 0
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -61,6 +61,49 @@ The layout serves the following broader system functions:
 
 ### Conclusion
 This page is designed to control user authentication, access control, and user onboarding. It ensures that users can securely access various academic and institutional services while providing them with the necessary help and onboarding information.
+
+--•--•--
+
+## Portal Path Endpoint: Need help?
+- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3DXr-NNpD5mGKOkqYpo6NJ6A%26nonce%3DLzmY3eBXjF-PHpDrna4N4Q%26code_challenge%3DNoXUGohQjM-NiPyqq5uj7Ekoiykj-lzLT739R8vq7Sw%26code_challenge_method%3DS256#
+### Structural Analysis Breakdown:
+### Page Layout and Functionality
+
+#### 1. Actions and Transactional Parameters
+- **Login/Sign-In**: The page controls the login process for users to access their academic portal and institutional services.
+- **Access Control**: Users can access their class schedules, campus events, official documents, and academic progress.
+- **24/7 Access**: Users can log in from anywhere, anytime, from the campus or home.
+- **Security**: The login uses institutional credentials for secure access.
+- **Sign-Up**: Users can request access if they are new to the system.
+- **Help**: Users can seek help if they need assistance with the login process.
+
+#### 2. Data Element Blocks and Table Structure
+- **Header Section**:
+  - **Logo**: Displayed at the top of the page.
+  - **Welcome Message**: "Welcome to Saveetha Engineering College Workspace."
+  - **Features**: List of benefits such as accessing class schedules, booking events, and tracking progress.
+
+- **Login Section**:
+  - **Form Fields**:
+    - **Username**: Input field for user to enter their username.
+    - **Password**: Input field for user to enter their password.
+    - **Sign-In Button**: Button to submit the login credentials.
+    - **Help Link**: Link to get help with the login process.
+  - **New User Section**:
+    - **Link**: "New here?" to request access.
+    - **Request Access Link**: To request access if the user is new to the system.
+
+- **Footer Section**:
+  - **Security Notice**: "By continuing you agree to the latest security and privacy terms."
+
+#### 3. Structural Functionality
+- **User Authentication**: The page ensures that users can log in using their institutional credentials, providing a secure and seamless login experience.
+- **User Experience**: The layout is designed to be user-friendly, with clear sections for login, help, and new user access.
+- **System Integration**: The page integrates with the broader system by allowing users to access their academic and institutional services securely and conveniently.
+- **Security Measures**: The use of institutional credentials and the 24/7 access feature ensure that the system is secure and accessible to users at any time.
+
+### Summary
+This page is designed to facilitate the login process for students at Saveetha Engineering College, ensuring they can access their academic and institutional services securely and conveniently. The layout is structured to provide clear and intuitive access to login, help, and new user access, while also emphasizing the security and privacy terms.
 
 --•--•--
 
