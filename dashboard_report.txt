@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 2
-**Pending Unexplored Queue Scope:** 0
+**Total Unique Sub-System Paths Mapped:** 1
+**Pending Unexplored Queue Scope:** 1
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -11,81 +11,43 @@ The page is a login page for the Saveetha Engineering College Workspace. It is d
 
 ### Actions and Transactional Parameters
 1. **Sign in**: The primary action is to sign in using the username and password provided.
-2. **Forgot help**: A link to request help with the login process.
+2. **Forgot help**: A link to request help if the user needs assistance.
 3. **Request access**: A link for new users to request access to the system.
-4. **Agree to terms**: A note indicating that by continuing, users agree to the latest security and privacy terms.
+4. **Agree to terms**: A note indicating that by continuing, the user agrees to the latest security and privacy terms.
 
 ### Data Element Blocks
 1. **Header Section**:
    - **Logo**: The Saveetha Engineering College logo is displayed at the top.
    - **Welcome Message**: "Welcome to Saveetha Engineering College Workspace" is prominently displayed.
-   - **Features**: A list of features such as accessing class schedules, booking events, and tracking academic progress.
+   - **Features**: A list of features such as accessing class schedules, booking events, and tracking progress.
 
 2. **Login Section**:
    - **Username Field**: A text input field for the username.
    - **Password Field**: A text input field for the password.
    - **Sign in Button**: A green button labeled "Sign in" to submit the login credentials.
-   - **Forgot help**: A link to request help with the login process.
+   - **Forgot help**: A link to request help if the user needs assistance.
    - **Request access**: A link for new users to request access to the system.
-   - **Agree terms**: A note indicating that by continuing, users agree to the latest security and privacy terms.
 
 3. **Footer Section**:
    - **Authentication**: A section explaining that the login is secure using institutional credentials.
    - **24/7 Access**: A section stating that access is available anytime from campus or home.
 
 ### Table Structure
-The page is structured as follows:
-- **Header**: Contains the logo and welcome message.
-- **Main Content**: Contains the login form and features.
-- **Footer**: Contains the authentication and access information.
+The page is structured with a main content area on the left and a login form on the right. The main content area contains the welcome message, features, and footer sections. The login form is on the right side, containing fields for username and password, a sign-in button, and links for help and access.
 
 ### Score Layout
-The page is designed to be user-friendly and secure. The login form is prominently displayed, and the features are clearly listed. The footer provides additional information about the login process and access options.
+The page is designed to be user-friendly and secure. The login form is prominently displayed, and the main content area provides clear information about the system's features. The footer section ensures that users are aware of the security measures in place.
 
-### Variable Value
-- **Username Field**: The username is a text input field.
-- **Password Field**: The password is a text input field.
-- **Sign in Button**: The sign in button is a green button.
-- **Forgot help**: The link to request help is a text link.
-- **Request access**: The link for new users to request access is a text link.
-- **Agree terms**: The note indicating agreement to terms is a text note.
+### Variable Values
+- **Username Field**: The username field is empty.
+- **Password Field**: The password field is empty.
+- **Sign in Button**: The sign-in button is not clicked.
+- **Forgot help**: The "Forgot help" link is not clicked.
+- **Request access**: The "Request access" link is not clicked.
+- **Agree to terms**: The user has not agreed to the terms.
 
-### Structural Function
-The page serves the wider system functions by providing a secure login mechanism for students to access their academic portal and institutional services. The features listed in the header ensure that users can easily find the information they need, such as class schedules, events, and academic progress. The footer provides additional information about the login process and access options, ensuring that users understand the security and privacy terms.
-
---•--•--
-
-## Portal Path Endpoint: Need help?
-- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3DC-fmOpmPVPGbuXmrMNO92A%26nonce%3DgLZ15YPaBKz8esuxB6_3ZA%26code_challenge%3D-4yN_uwM6TFu945WTcC-CePW1oOrOePdc5DwOIOAK_U%26code_challenge_method%3DS256#
-### Structural Analysis Breakdown:
-This page is the login page for the Saveetha Engineering College Workspace. It is designed to allow students to securely access their academic portal and institutional services using their account credentials. The page is divided into two main sections: the left side with the login form and the right side with additional information about the workspace.
-
-### 1. Actions and Transactional Parameters
-The page controls the following actions and transactional parameters:
-- **Sign in**: The user can sign in using their username and password.
-- **Need help?**: There is a link to request help if the user needs assistance.
-- **Request access**: There is a link for new users to request access to the system.
-- **24/7 Access**: The system is available 24/7 from the campus or home.
-- **Central Auth**: The login is managed through Central Auth.
-
-### 2. Data Element Blocks and Table Structure
-The page is structured with the following data elements:
-- **Username and Password Fields**: The user needs to enter their username and password to sign in.
-- **Sign in Button**: The user can click the "Sign in" button to submit their credentials.
-- **Need help? Link**: A link to request help if the user needs assistance.
-- **Request access Link**: A link for new users to request access to the system.
-- **24/7 Access Information**: A block indicating that the system is available 24/7 from the campus or home.
-- **Central Auth Information**: A block indicating that the login is managed through Central Auth.
-
-### 3. Layout and Functionality
-The layout serves the following wider system functions:
-- **User Authentication**: The page allows users to authenticate themselves using their credentials.
-- **Access to Workspace**: Once authenticated, users can access their academic portal and institutional services.
-- **24/7 Availability**: The system is available 24/7, ensuring that students can access their resources anytime.
-- **Central Auth Integration**: The login is managed through Central Auth, ensuring a standardized and secure login process.
-- **Help and Support**: The page includes links for help and support, ensuring that users can get assistance if needed.
-
-Overall, this page is designed to provide a secure and user-friendly login experience for students to access their academic resources and services.
+### Structural Functionality
+The page serves the wider system functions by providing a secure login mechanism for students to access their academic portal and institutional services. The login form is designed to be user-friendly, and the main content area provides clear information about the system's features. The footer section ensures that users are aware of the security measures in place.
 
 --•--•--
 
