@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 1
-**Pending Unexplored Queue Scope:** 1
+**Total Unique Sub-System Paths Mapped:** 2
+**Pending Unexplored Queue Scope:** 0
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -61,6 +61,89 @@ The layout serves the following broader system functions:
 
 ### Conclusion
 This page is designed to control user authentication, access control, and user onboarding. It ensures that users can securely access various academic and institutional services while providing them with the necessary help and onboarding information.
+
+--•--•--
+
+## Portal Path Endpoint: Need help?
+- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3DZEu97Zsko5S7slfNRkOVkQ%26nonce%3DwWC1J9BeF7skOZjgD6wrWQ%26code_challenge%3DgYurX4HhyG_ctl9ihyjWCAEgqW3JL-cn-NYvfKlul-M%26code_challenge_method%3DS256#
+### Structural Analysis Breakdown:
+### Page Overview
+
+This page is the login page for the Saveetha Engineering College Workspace. It is designed to allow users to securely access their academic portal and institutional services using their credentials. The page is divided into two main sections: the main content area and the login form.
+
+### Main Content Area
+
+1. **Header Section:**
+   - **Logo:** The top left corner features the Saveetha Engineering College logo.
+   - **Welcome Message:** Below the logo, there is a welcome message that reads, "Welcome to Saveetha Engineering College Workspace."
+   - **Features:** The page lists several features that users can access, including:
+     - Accessing class schedules and groups.
+     - Booking campus events, seminars, and workshops.
+     - Requesting letters and official documents.
+     - Tracking mentor guides and academic progress.
+
+2. **Authentication Section:**
+   - **Authentication Icon:** There is a lock icon next to the text "Authentication."
+   - **Text:** The text below the icon reads, "Secure login using your institutional credentials."
+
+### Login Form
+
+1. **Form Header:**
+   - **Logo:** The top left corner features the Saveetha Engineering College logo.
+   - **Title:** Below the logo, the title reads, "Sign in."
+
+2. **Form Fields:**
+   - **Username Field:** A text input field labeled "Username" where users can enter their username.
+   - **Password Field:** A text input field labeled "Password" where users can enter their password.
+   - **Submit Button:** A green button labeled "Sign in" that users can click to submit their credentials.
+
+3. **Help Link:**
+   - **Link:** There is a link labeled "Need help?" which likely provides additional support or assistance for users.
+
+4. **Additional Links:**
+   - **New User Link:** There is a link labeled "New here?" which likely provides information or assistance for new users.
+   - **Request Access Link:** There is a link labeled "Request access" which likely allows users to request access to the system.
+
+### Footer Section
+
+1. **Footer Text:**
+   - **Text:** The text at the bottom of the page reads, "By continuing you agree to the latest security and privacy terms."
+
+### Analysis
+
+This page is designed to facilitate the login process for students and staff at Saveetha Engineering College. It provides clear and concise information about the features available and the login process. The use of a login form with fields for username and password, along with a submit button, ensures that users can easily access their institutional services. The inclusion of links for help and new users indicates a focus on user support and assistance. The footer text serves as a reminder of the terms and conditions that users must agree to before accessing the system.
+
+### Transactional Parameters
+
+1. **User Authentication:**
+   - **Action:** The user needs to enter their username and password to log in.
+   - **Outcome:** Successful login will allow the user to access their institutional services.
+
+2. **New User Registration:**
+   - **Action:** Users can request access to the system if they are new.
+   - **Outcome:** This allows new users to register and gain access to the system.
+
+3. **Help and Support:**
+   - **Action:** Users can seek help or assistance if they need it.
+   - **Outcome:** This ensures that users can resolve any issues they may encounter during the login process.
+
+### Data Elements and Layout Structure
+
+1. **Header Section:**
+   - **Logo:** Central to the top of the page.
+   - **Welcome Message:** Below the logo, providing a welcoming message.
+   - **Features List:** Below the welcome message, listing the available features.
+
+2. **Main Content Area:**
+   - **Authentication Section:** Below the features list, providing information on how to log in.
+   - **Login Form:** Below the authentication section, containing the login fields and submit button.
+
+3. **Footer Section:**
+   - **Footer Text:** At the bottom of the page, reminding users of the terms and conditions.
+
+### Functionality and Purpose
+
+This page serves as the primary entry point for users to access their institutional services. It provides a clear and structured layout for users to follow, ensuring a smooth and secure login process. The inclusion of help links and new user registration options ensures that users can easily navigate and understand the system. The footer text serves as a reminder of the terms and conditions, ensuring that users are aware of the legal and privacy aspects of using the system.
 
 --•--•--
 
