@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 1
-**Pending Unexplored Queue Scope:** 1
+**Total Unique Sub-System Paths Mapped:** 2
+**Pending Unexplored Queue Scope:** 0
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -61,6 +61,68 @@ The layout serves the following broader system functions:
 
 ### Conclusion
 This page is designed to control user authentication, access control, and user onboarding. It ensures that users can securely access various academic and institutional services while providing them with the necessary help and onboarding information.
+
+--•--•--
+
+## Portal Path Endpoint: Need help?
+- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3D4vnJp5ciYQtWx2RhEZiaTQ%26nonce%3DoGzckVSmFPUbuiW_pqfSLg%26code_challenge%3DHk6eTBJ7JG5yqvVTu2fzobebK2FvN2ZRFYWCQTqo7Lw%26code_challenge_method%3DS256#
+### Structural Analysis Breakdown:
+Certainly! Let's break down the elements and their roles in the student portal layout you've described.
+
+### 1. Actions and Transactional Parameters
+The page controls several specific actions and transactional parameters:
+- **Sign In**: Users can sign in using their credentials.
+- **Accessing Services**: Users can access various academic and institutional services such as class schedules, campus events, official documents, and more.
+- **24/7 Access**: Users can access the system anytime from campus or home.
+- **Request Access**: New users can request access to the system.
+- **Central Authentication**: The system uses central authentication for user access.
+
+### 2. Data Element Blocks and Table Structure
+The page is divided into several key sections:
+- **Header Section**: Contains the logo and navigation links.
+- **Main Content Area**: Divided into two main sections:
+  - **Left Section**: Contains the welcome message, list of services, and authentication information.
+  - **Right Section**: Contains the sign-in form with fields for username and password, and a "Sign in" button.
+- **Footer Section**: Contains a link to request access for new users and a note about agreeing to security terms.
+
+### 3. Layout and Functionality
+The layout serves the following broader system functions:
+- **User Authentication**: Ensures that users can securely access the system using their credentials.
+- **Service Availability**: Provides a list of available services that users can access.
+- **Centralized Access**: Facilitates access to the system from anywhere, anytime.
+- **User Support**: Offers a link for new users to request access and a note about agreeing to terms.
+
+### Detailed Breakdown
+#### Header Section
+- **Logo**: Displays the college's logo.
+- **Navigation Links**: Likely includes links to different sections of the portal.
+
+#### Main Content Area
+- **Left Section**:
+  - **Welcome Message**: "Welcome to Saveetha Engineering College Workspace."
+  - **List of Services**: 
+    - Access your class schedules and groups.
+    - Book campus events, seminars, and workshops.
+    - Request letters and official documents.
+    - Track mentor guides and academic progress.
+  - **Authentication Information**: 
+    - "Central Authentication" indicates that the system uses central authentication.
+    - "Available anytime from campus or home" emphasizes the 24/7 access feature.
+
+- **Right Section**:
+  - **Sign-in Form**:
+    - **Username Field**: Placeholder text for user input.
+    - **Password Field**: Placeholder text for user input.
+    - **"Sign in" Button**: Enables users to submit their credentials.
+    - **"Need help?" Link**: Provides support for users who need assistance.
+    - **"Request access" Link**: For new users to request access to the system.
+    - **"New here?" Note**: Indicates that new users can request access.
+
+#### Footer Section
+- **Note**: "By continuing you agree to the latest security and privacy terms." This note informs users about the terms they are agreeing to.
+
+### Conclusion
+This layout is designed to provide a seamless and secure user experience, ensuring that students can access their academic and institutional services efficiently. The use of central authentication, 24/7 access, and clear navigation helps in maintaining a user-friendly interface.
 
 --•--•--
 
