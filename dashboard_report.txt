@@ -1,7 +1,7 @@
 # Saveetha Learner Portal Deep Reverse-Engineered Specification
 
-**Total Unique Sub-System Paths Mapped:** 1
-**Pending Unexplored Queue Scope:** 1
+**Total Unique Sub-System Paths Mapped:** 2
+**Pending Unexplored Queue Scope:** 0
 
 ## Portal Path Endpoint: Sub-System Node Channel
 - **Direct Link Target:** https://learner.saveetha.in
@@ -61,6 +61,41 @@ The layout serves the following broader system functions:
 
 ### Conclusion
 This page is designed to control user authentication, access control, and user onboarding. It ensures that users can securely access various academic and institutional services while providing them with the necessary help and onboarding information.
+
+--•--•--
+
+## Portal Path Endpoint: Need help?
+- **Direct Link Target:** https://accounts.saveetha.in/login/?next=/authorize/%3Fresponse_type%3Dcode%26client_id%3Ds8kDBbZEETxhItUhIVMlWFsfK3RsM4qlroZ7eeOl%26redirect_uri%3Dhttps%253A//learner.saveetha.in/sso/callback/%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520groups%26state%3DSM40jlJkvDWMWyizfnPAow%26nonce%3DjY3WDGQfO6sffApN6EdCqw%26code_challenge%3DTO3m_0H9_xltV2w3nPO1Jfb2jt8jMzQSNlvjUCLkb7E%26code_challenge_method%3DS256#
+### Structural Analysis Breakdown:
+This page is the login page for the Saveetha Engineering College Workspace. It is designed to allow students to securely access their academic portal and institutional services using their account credentials. The page is divided into two main sections: the left side with the login form and the right side with additional information about the workspace.
+
+### 1. Actions and Transactional Parameters
+- **Sign in**: The user can sign in using their account credentials.
+- **Access**: The user can access their class schedules, groups, campus events, seminars, workshops, official documents, mentor guides, and academic progress.
+- **24/7 Access**: The user can access the workspace anytime from campus or home.
+- **Request Access**: The user can request access if they are new to the system.
+- **Central Auth**: The login is managed through Central Auth, ensuring secure authentication.
+
+### 2. Data Element Blocks and Table Structure
+- **Login Form**:
+  - **Username**: A text input field for the username.
+  - **Password**: A text input field for the password.
+  - **Sign in Button**: A green button labeled "Sign in" to submit the login credentials.
+  - **Need help?**: A link to get help with the login process.
+  - **New here?**: A link to request access if the user is new to the system.
+  - **Privacy Terms**: A link to agree to the latest security and privacy terms.
+
+- **Additional Information**:
+  - **Authentication**: A section explaining that the login is secure using institutional credentials.
+  - **24/7 Access**: A section stating that the workspace is available anytime from campus or home.
+
+### 3. Structural Functionality
+- **Login Process**: The page controls the login process, allowing users to sign in using their credentials.
+- **Workspace Access**: The page provides access to various institutional services, ensuring students can manage their academic and institutional needs.
+- **Security and Privacy**: The page includes links to help users with the login process and to agree to the privacy terms, ensuring a secure and transparent user experience.
+- **Central Auth Integration**: The page integrates with Central Auth, ensuring a standardized and secure login process.
+
+Overall, this page serves as a critical entry point for students to access their academic and institutional resources, ensuring a seamless and secure user experience.
 
 --•--•--
 
